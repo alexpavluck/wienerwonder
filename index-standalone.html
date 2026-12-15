@@ -81,9 +81,20 @@ h1 em{display:block}
 .album-controls{gap:9px}
 .prev{transform:rotate(180deg)}
 
-/* Keep the legs and face at their original proportions as the back grows. */
-.rates{background:var(--sky);border-top:var(--rule);padding-bottom:2.5rem}
+body,main,.rates,.rates>.wrap{display:flex;flex-direction:column}
+body{min-height:100vh;min-height:100dvh}
+main,.rates,.rates>.wrap{flex:1 0 auto}
+.rates,footer{background:var(--sky)}
+.rates{border-top:var(--rule);padding-bottom:2.5rem}
+footer .wrap{border-top:1px solid var(--ink);padding:1.25rem 0;text-align:center;font-size:.93rem}
+footer span{display:inline-block}
+footer span+span::before{content:'·';margin-inline:.75rem}
+@media(max-width:640px){
+  footer .wrap>span{display:block}
+  footer span+span::before{content:none}
+}
 .rate-strip{min-height:clamp(136px,11.5vw,165px);gap:1.4rem}
+/* Keep the legs and face at their original proportions as the back grows. */
 .runner{width:43%;--extra:0}
 .chest,.back,.ball{transition:transform .45s cubic-bezier(.2,.75,.3,1)}
 .chest{transform:translateX(calc(var(--extra) * 48px))}
@@ -147,7 +158,7 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
   .actions{margin-top:1.5rem}
   .album{width:93%;box-shadow:4px 4px var(--ink)}
   .caption{font-size:clamp(1.25rem,5.8vw,1.8rem)}
-  .rate-strip{justify-content:center;flex-wrap:wrap;padding-block:2rem;column-gap:5%;row-gap:1.5rem;max-width:520px}
+  .rate-strip{justify-content:center;flex-wrap:wrap;padding-block:2rem;column-gap:5%;row-gap:1.5rem;width:min(100%,520px);margin-inline:auto}
   .rate{flex-direction:column;gap:.4rem;width:40%}
   .rate strong{font-size:3.5rem}
   .rate br{display:none}
@@ -297,6 +308,9 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
   </section>
 
 </main>
+<footer>
+  <p class="wrap"><span>© <span id="year">2026</span> Wiener Wonderland LLC</span><span>Lake Claire, Atlanta</span><span>Hello from Tracy &amp; Alex</span></p>
+</footer>
 
 <dialog id="approach" aria-labelledby="approach-title">
       <button class="close round" aria-label="Close">×</button>
@@ -329,6 +343,7 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
         </div>
 </dialog>
 <script>
+document.getElementById('year').textContent = new Date().getFullYear();
 document.querySelectorAll('[data-dialog]').forEach(button => {
   button.addEventListener('click', () => {
     if (menu.getAttribute('aria-expanded') === 'true') menu.focus();
