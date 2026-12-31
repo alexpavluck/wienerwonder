@@ -5,205 +5,141 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiener Wonderland | One-on-one dachshund daycare in Lake Claire, Atlanta</title>
 <meta name="description" content="In-home dachshund daycare in Lake Claire, Atlanta. One dog at a time, $30 for an 8-hour day and $5 for each extra hour. Private walks, play, naps and photo updates included.">
-<meta name="theme-color" content="#fff6e5">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23ffda6b'/%3E%3Cpath fill='%23351e18' d='M9 16Q16 4 30 14L34 21H45Q45 32 29 32L27 40H10Z'/%3E%3Cellipse cx='12' cy='24' rx='7' ry='13' fill='%23a85529'/%3E%3Ccircle cx='27' cy='19' r='2' fill='white'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format('woff2');font-weight:700 900;font-display:swap}
-@font-face{font-family:Fraunces;src:url(fonts/fraunces-italic.woff2) format('woff2');font-weight:700 900;font-style:italic;font-display:swap}
-@font-face{font-family:Outfit;src:url(fonts/outfit.woff2) format('woff2');font-weight:400 800;font-display:swap}
+@font-face{font-family:'Familjen Grotesk';src:url(fonts/familjen-grotesk.woff2) format('woff2');font-weight:400 700;font-display:swap}
 @font-face{font-family:Caveat;src:url(fonts/caveat.woff2) format('woff2');font-weight:600;font-display:swap}
+/* Mustard, ketchup, sky and dog. Flat fields of colour do the separating. */
 :root{
-  --cream:#fff6e5; --paper:#fffdf6; --ink:#351e18; --red:#cc3c21; --sky:#acdaec; --sun:#ffdc72;
-  --display:Fraunces,Georgia,serif; --rule:2px solid var(--ink);
+  --mustard:#ffe798; --red:#d42a1a; --sky:#acdaec; --paper:#fff; --ink:#351e18;
+  --display:Fraunces,Georgia,serif; --edge:clamp(20px,5vw,72px); --gap:clamp(12px,1.6vw,24px);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:1rem}
-body,h1,h2,h3,p,figure,ul{margin:0}
-body{background:var(--cream);color:var(--ink);font:400 1.125rem/1.52 Outfit,system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body,h1,h2,p,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:400 1.125rem/1.5 'Familjen Grotesk',system-ui,sans-serif}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
 button,a,summary{touch-action:manipulation}
-:focus-visible{outline:3px solid #175db6;outline-offset:5px}
-::selection{background:var(--sun);color:var(--ink)}
+:focus-visible{outline:3px solid #175db6;outline-offset:4px}
+::selection{background:var(--ink);color:var(--mustard)}
 img,svg{display:block;max-width:100%}
 .icon{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.wrap{width:min(87%,1180px);margin-inline:auto}
-h1,h2,h3,.brand,.rate strong,.total{font-family:var(--display);font-weight:850;letter-spacing:-.035em;line-height:1}
-em{color:var(--red);font-weight:800}
-h2{font-size:clamp(2.8rem,5.2vw,4.8rem);text-wrap:balance}
-.label{display:flex;gap:.5rem;align-items:center;font-size:.86rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
-.label .icon{color:var(--red);width:1.4em;height:1.4em;stroke-width:2.5}
-.pill,.round{display:inline-flex;align-items:center;justify-content:center;border:var(--rule);border-radius:99px;transition:background .16s,transform .16s,box-shadow .16s}
-.pill{gap:.7em;font-weight:650;font-size:1rem;line-height:1.25;padding:.8em 1.4em;text-decoration:none}
-.primary{background:var(--red);color:var(--paper);box-shadow:4px 4px var(--ink);font-size:1.1rem;padding:.94em 1.45em;gap:1.1em}
-.round{width:2.55rem;height:2.55rem}
-.round .icon{width:1.17rem}
-.pill:hover,.round:not(:disabled):hover{background:var(--sun);color:var(--ink);transform:translateY(-2px);box-shadow:2px 3px var(--ink)}
-.pill:active,.round:not(:disabled):active{transform:translate(2px,2px);box-shadow:none}
-.round:disabled{cursor:default;opacity:.4}
-header{border-bottom:var(--rule)}
-.topbar,nav,.brand,.actions,.album-controls,.album figcaption,.rate-strip,.rate,.stepper{display:flex;align-items:center}
-.topbar,.album figcaption,.rate-strip{justify-content:space-between}
-.topbar{min-height:94px;gap:1rem}
-.brand{gap:.4em;font-size:1.65rem;line-height:.87;text-decoration:none;letter-spacing:-.045em;font-weight:900}
+.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--edge)}
+h1,h2,.brand,.total{font-family:var(--display);font-weight:850;letter-spacing:-.035em;line-height:1}
+h2{font-size:clamp(2.1rem,5.2vw,4.75rem);text-wrap:balance}
+.button{display:inline-block;background:var(--red);color:#fff;border-radius:99px;font-weight:650;line-height:1.25;padding:.95em 1.6em;text-decoration:none;transition:background .16s,transform .16s}
+.button:hover{background:var(--ink)}
+.round{display:inline-grid;place-items:center;width:3rem;height:3rem;flex:none;border-radius:50%;background:var(--ink);color:#fff;font-size:1.5rem;line-height:1;transition:background .16s,transform .16s}
+.round:not(:disabled):hover{background:var(--red)}
+.button:active,.round:not(:disabled):active{transform:scale(.95)}
+.round:disabled{cursor:default;opacity:.3}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:92px}
+.brand{display:flex;align-items:center;gap:.4em;font-size:1.65rem;line-height:.87;text-decoration:none;letter-spacing:-.045em;font-weight:900}
 .brand svg{width:3.65em;aspect-ratio:216/96;height:auto}
-nav{gap:clamp(1.7rem,3.2vw,3rem);font-size:1.05rem;font-weight:600}
+nav{display:flex;align-items:center;gap:clamp(1.4rem,3vw,2.75rem);font-weight:600}
 nav a{text-decoration:none}
-nav :is(a,button):hover,.text-link:hover,summary:hover{color:var(--red);text-decoration:underline}
-.phone{padding:.7em 1.1em;order:1}
+nav :is(a,button):hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
 .menu{display:none}
 
-/* The snapshot sits a little crooked, but its controls stay on the print. */
-.hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:5%;padding-block:clamp(64px,5.6vw,84px) clamp(60px,5.1vw,78px)}
-h1{font-size:clamp(4.25rem,8.85vw,7.6rem);word-spacing:.045em;line-height:.94;margin:.2em 0 .23em}
-h1 em{display:block}
-.intro{font-size:clamp(1.15rem,1.55vw,1.37rem);line-height:1.43;max-width:22em;text-wrap:pretty}
-.actions{gap:2rem;margin-top:2rem;flex-wrap:wrap}
-.text-link{display:inline-flex;align-items:center;gap:.4em;font-weight:600;font-size:1.05rem}
-.text-link .icon{width:1.05em}
-.price-link{display:block;text-align:left;text-decoration:none;font-size:1.16rem;line-height:1.45}
-.price-link strong{display:flex;align-items:center;gap:.4em;text-decoration:underline;text-underline-offset:.16em}
-.price-link small{display:block;font-size:.87em;font-weight:500}
-.price-link:hover{text-decoration:none}
-.album{position:relative;width:96%;margin-inline:auto;transform:rotate(3deg);background:var(--paper);border:var(--rule);box-shadow:5px 6px var(--ink);padding:2.6% 2.6% 0}
-.album::before{content:"";position:absolute;z-index:1;width:33%;height:8%;top:-4%;left:33%;transform:rotate(-8deg);background:repeating-linear-gradient(90deg,#ffdf8073 0 2px,transparent 2px 4px),#ffdb73d9}
-.photos{display:grid;grid-template:100% / 100%;aspect-ratio:1.17;overflow:hidden;border:1.5px solid var(--ink);background:var(--sky)}
-.photos img{grid-area:1/1;width:100%;height:100%;min-height:0;min-width:0;object-fit:cover;object-position:right top}
-.photos img[hidden]{display:none}
-.photos .portrait{object-position:50% 36%}
-.photos .pool{object-position:50% 43%}
-.photos .porch{object-position:50% 34%}
-.photos .couch{object-position:65% center}
-.album figcaption{gap:6px;padding:2.8% .5% 3% 2%}
-.caption{display:flex;align-items:center;gap:.4em;font:600 clamp(1.35rem,2.2vw,1.95rem)/1 Caveat,cursive}
-.heart{width:1.05em;color:var(--red);transform:rotate(8deg)}
-.album-controls{gap:9px}
-.prev{transform:rotate(180deg)}
-
-body,main,.rates,.rates>.wrap{display:flex;flex-direction:column}
-body{min-height:100vh;min-height:100dvh}
-main,.rates,.rates>.wrap{flex:1 0 auto}
-.rates,footer{background:var(--sky)}
-.rates{border-top:var(--rule);padding-bottom:2.5rem}
-footer .wrap{border-top:1px solid var(--ink);padding:1.25rem 0;text-align:center;font-size:.93rem}
-footer span{display:inline-block}
-footer span+span::before{content:'·';margin-inline:.75rem}
-@media(max-width:640px){
-  footer .wrap>span{display:block}
-  footer span+span::before{content:none}
+.hero{display:grid;grid-template-columns:1fr 1fr}
+.hero-copy{align-self:center;padding:clamp(40px,5vw,80px) var(--edge);padding-left:max(var(--edge),calc((100vw - 1440px)/2 + var(--edge)))}
+.hero>img{align-self:center;width:auto;max-width:none;height:auto;aspect-ratio:1.15;object-fit:cover;object-position:88% center;margin-block:clamp(16px,2vw,32px) clamp(48px,6vw,88px);margin-right:max(var(--edge),calc((100vw - 1440px)/2 + var(--edge)));justify-self:stretch;min-width:0}
+h1{font-size:clamp(3.4rem,7.2vw,7.2rem);line-height:.92}
+h1>span{display:block;white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* The full stop is the tennis ball the dog is chasing at the foot of the page. */
+.stop{display:inline-block;width:.33em;height:.33em;margin-left:.05em;vertical-align:-.03em;animation:drop 1.1s .25s both}
+@keyframes drop{
+  0%{transform:translateY(-1.7em) rotate(-200deg);opacity:0;animation-timing-function:ease-in}
+  12%{opacity:1}
+  40%{transform:none;animation-timing-function:ease-out}
+  58%{transform:translateY(-.5em) rotate(60deg);animation-timing-function:ease-in}
+  74%{transform:rotate(110deg);animation-timing-function:ease-out}
+  86%{transform:translateY(-.14em) rotate(140deg);animation-timing-function:ease-in}
+  to{transform:rotate(200deg)}
 }
-.rate-strip{min-height:clamp(136px,11.5vw,165px);gap:1.4rem}
+.intro{max-width:25em;margin-top:1.75rem;font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.42;text-wrap:pretty}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:2rem}
+.actions a:not(.button){font-weight:600}
+
+/* Each photo grows by its own proportions, so both rows finish at one height. */
+.day{padding-block:clamp(40px,4vw,64px) clamp(72px,8vw,120px)}
+.day-intro{display:grid;grid-template-columns:1.5fr 1fr;gap:var(--edge);align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.day-intro p{max-width:32em}
+.photos{display:flex;gap:var(--gap)}
+.photos+.photos{margin-top:clamp(20px,2.4vw,36px)}
+.photos>*{flex:var(--w) 1 0;min-width:0}
+.photos img{width:100%;height:auto;aspect-ratio:var(--w);object-fit:cover}
+figcaption{margin-top:.5rem;font:600 clamp(1.6rem,2.3vw,2.1rem)/1.1 Caveat,cursive}
+.leaf{align-self:center;padding-left:clamp(0px,1vw,16px);font-size:clamp(1.125rem,2.1vw,1.9rem);line-height:1.32;font-weight:600;text-wrap:pretty}
+
+/* Pricing and sign-off share one blue band that closes the page. */
+.rates,footer{background:var(--sky)}
+.rates{padding-block:clamp(44px,4vw,64px) clamp(20px,2vw,32px);overflow:hidden}
+.rates h2{font-size:clamp(2.1rem,3.6vw,3.25rem)}
+.close-band{display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:clamp(2rem,5vw,5rem);margin-top:clamp(20px,2.4vw,36px)}
 /* Keep the legs and face at their original proportions as the back grows. */
-.runner{width:43%;--extra:0}
+.runner{width:100%;--extra:0}
 .chest,.back,.ball{transition:transform .45s cubic-bezier(.2,.75,.3,1)}
 .chest{transform:translateX(calc(var(--extra) * 48px))}
 .back{transform-origin:110px 0;transform:scaleX(calc(1 + var(--extra) * 2.4))}
 .runner.caught .ball{transform:translateY(-51px)}
-.rate{gap:1em}
-.rate strong{font-size:clamp(3rem,5vw,4.6rem);white-space:nowrap}
-.rate span{font-size:clamp(1.1rem,1.55vw,1.4rem);font-weight:550;line-height:1.16}
-.divider{height:60px;border-left:var(--rule);opacity:.55}
-summary{cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-#estimate{background:var(--cream);width:min(100%,650px);margin:auto;padding:clamp(20px,3vw,36px);box-shadow:4px 4px var(--ink);border:var(--rule)}
-#estimate h3{font-size:2rem;margin-bottom:1rem}
-.estimate-row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.stepper{gap:1.1rem;font-weight:600;font-size:1.25rem}
-#hours{min-width:4.1em;text-align:center}
-.total{font-size:2.7rem}
-#breakdown{margin-top:.9rem;font-size:1rem}
-#estimate .text-link{margin-top:1.2rem}
+.quote{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:1rem 1.5rem}
+.quote>:is(#breakdown,.button){grid-column:1/-1;justify-self:start}
+.total{font-size:clamp(4rem,6vw,5.5rem);min-width:2.05em;font-variant-numeric:lining-nums}
+.stepper{display:flex;align-items:center;gap:.9rem;font-weight:650;font-size:1.375rem}
+#hours{min-width:4.6em;text-align:center}
+#breakdown{text-wrap:balance}
+
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.35rem 2rem;padding-block:1.75rem;font-size:1rem}
 
 /* Keep practical details and booking within reach without extending the page. */
-dialog{width:min(90%,560px);max-height:85dvh;background:var(--cream);color:var(--ink);padding:clamp(24px,4vw,42px);border:var(--rule);box-shadow:5px 5px var(--ink)}
-dialog::backdrop{background:#351e1877}
-dialog h2{font-size:clamp(1.9rem,8vw,3rem);padding-right:2.75rem;margin-bottom:1.5rem}
-dialog .close{position:absolute;right:1rem;top:1rem;font-size:1.55rem}
-dialog .actions{gap:1.4rem;justify-content:flex-start}
-#services{padding:0;list-style:none;margin-top:1.5rem}
-#services li{display:flex;align-items:baseline;gap:.85rem;margin-top:.85rem}
-#services .icon{align-self:flex-start;margin-top:.17em;color:var(--red);stroke-width:2.6}
-details{border-bottom:1.5px solid var(--ink)}
-details:first-child{border-top:1.5px solid var(--ink)}
-summary{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;font-weight:600;font-size:1.25rem;line-height:1.25;padding:1.35rem 0}
-summary::after{content:'+';font-size:1.8rem;line-height:1;font-weight:400}
+dialog{width:min(90%,580px);max-height:85dvh;background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);border:0}
+dialog::backdrop{background:#351e18b3}
+dialog h2{font-size:clamp(2.1rem,6vw,3rem);padding-right:3.5rem;margin-bottom:1.25rem}
+dialog .close{position:absolute;right:1.1rem;top:1.1rem}
+dialog .actions{margin-top:1.75rem}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;cursor:pointer;list-style:none;font-weight:600;font-size:1.25rem;line-height:1.35;padding:.75rem 0}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--red)}
+summary::after{content:'+';font-size:1.75rem;line-height:1;font-weight:400}
 details[open] summary::after{content:'−'}
-details p{padding:0 2rem 1.5rem 0;max-width:36em}
+details p{padding:0 2rem 1rem 0}
 
-@media(max-width:1000px){
-  .wrap{width:90%}
-  .brand{font-size:1.4rem}
-  .topbar{min-height:82px}
-  .hero{gap:3%}
-  .actions{gap:1.35rem}
-  .primary,.text-link{font-size:1rem}
-  .primary{padding:.9em 1.15em;gap:.7em}
-  .album-controls{gap:6px}
-  .album .round{width:2.2rem;height:2.2rem}
-  .rate-strip{gap:1rem}
-  .rate{gap:.7em}
+@media(max-width:1150px){
+  .close-band{grid-template-columns:1fr}
 }
 @media(max-width:800px){
-  .topbar{flex-wrap:wrap;gap:.75rem;padding-block:.9rem;min-height:0}
-  .phone{margin-left:auto;order:0}
-  .menu{display:inline-flex}
-  nav{order:1;width:100%;justify-content:space-evenly;padding:.75rem 0 .4rem;gap:.8rem}
+  .topbar{flex-wrap:wrap;min-height:76px;padding-block:.8rem}
+  .brand{font-size:1.4rem}
+  .menu{display:inline-grid}
+  .menu .icon{width:1.35rem;height:1.35rem}
+  nav{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:.25rem 1.2rem;padding-block:.5rem}
+  nav>*{padding-block:.5rem;text-align:left}
   .menu[aria-expanded=false]~nav{display:none}
-  .hero{grid-template-columns:1fr;max-width:560px;padding-block:2.7rem 3.6rem;gap:3.25rem}
-  .hero-copy{text-align:center}
-  .hero .label,.actions{justify-content:center}
-  h1{font-size:clamp(3.9rem,15.6vw,6.4rem);margin:.22em 0 .25em}
-  .intro{margin-inline:auto;max-width:24em}
-  .actions{margin-top:1.5rem}
-  .album{width:93%;box-shadow:4px 4px var(--ink)}
-  .caption{font-size:clamp(1.25rem,5.8vw,1.8rem)}
-  .rate-strip{justify-content:center;flex-wrap:wrap;padding-block:2rem;column-gap:5%;row-gap:1.5rem;width:min(100%,520px);margin-inline:auto}
-  .rate{flex-direction:column;gap:.4rem;width:40%}
-  .rate strong{font-size:3.5rem}
-  .rate br{display:none}
-  .runner{width:100%;max-width:440px;order:1}
-  #estimate{max-width:500px}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding-block:1.5rem 2.5rem}
+  .hero>img{margin:0 var(--edge) 2.5rem}
+  h1{font-size:clamp(3rem,14.5vw,6.8rem)}
+  .day-intro{grid-template-columns:1fr;gap:1.1rem}
+  .photos{flex-wrap:wrap}
+  .photos>*{flex:1 1 calc(50% - var(--gap))}
+  .photos>.wide{flex-basis:100%}
+  .leaf{padding-left:.25rem;font-size:clamp(1.125rem,3.6vw,1.75rem)}
 }
 @media(max-width:540px){
-  .brand{font-size:1.23rem}
-  .phone{padding:0;width:2.55rem;height:2.55rem}
-  .phone span{display:none}
-  .intro{font-size:1.1rem}
-  .label{font-size:.78rem}
-  .caption .heart{width:.96em}
-  .album-controls{gap:5px}
-  .hero .actions{gap:1.1rem}
-  .hero .primary{font-size:.94rem;padding:.95em 1em}
-  .price-link{font-size:.96rem}
-  .rate-strip{column-gap:4%}
-  .rate span{font-size:1rem}
-  nav{font-size:.95rem}
-  .stepper{gap:.5rem;font-size:1.05rem}
-  .total{font-size:2.2rem}
-  summary{font-size:1.1rem}
+  .quote{grid-template-columns:1fr;gap:1.1rem}
 }
-@media(max-width:380px){
-  .topbar{gap:.45rem}
-  .brand{font-size:1.05rem}
-  .hero .actions{gap:.8rem}
-  .primary,.text-link,.hero .primary{font-size:.9rem}
-  .hero .primary .icon{display:none}
-  .caption{font-size:1.12rem}
-  .heart{display:none}
-  .rate{width:44%}
-  .rate span{font-size:.92rem}
-  .stepper{gap:.25rem}
-  #estimate{padding:1rem}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body id="home">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
-  <symbol id="call" viewBox="0 0 24 24"><path d="M7 3H4a2 2 0 0 0-2 2c.8 9.2 7.8 16.2 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a17 17 0 0 1-7-7l2-2z"/></symbol>
-  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
   <symbol id="dog" viewBox="0 0 216 96">
     <g stroke="#351e18" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
       <path fill="#351e18" d="M49 63 35 84q-8 9 10 6l23-25m84 0 5 21q0 7 14 3 3-5-5-7l1-24"/>
@@ -217,57 +153,54 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
     </g>
   </symbol>
 </svg>
-<header>
+<header class="top">
   <div class="wrap topbar">
     <a class="brand" href="#home"><svg aria-hidden="true"><use href="#dog"/></svg>Wiener<br>Wonderland</a>
-    <a class="pill phone" href="tel:14046474904" aria-label="Call (404) 647-4904"><svg class="icon" aria-hidden="true"><use href="#call"/></svg><span>(404) 647-4904</span></a>
     <button class="round menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     <nav id="nav" aria-label="Main">
-      <button data-dialog="approach" aria-haspopup="dialog">A day here</button>
+      <a href="#day">A day here</a>
       <a href="#pricing">Pricing</a>
       <button data-dialog="faq" aria-haspopup="dialog">FAQ</button>
-      <button data-dialog="contact" aria-haspopup="dialog">Contact</button>
+      <a href="tel:14046474904">(404) 647-4904</a>
     </nav>
   </div>
 </header>
 <main>
-  <section class="wrap hero" aria-labelledby="headline">
+  <section class="hero" aria-labelledby="headline">
     <div class="hero-copy">
-      <p class="label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Lake Claire, Atlanta</p>
-      <h1 id="headline">One dog <em>at a time.</em></h1>
-      <p class="intro">In-home daycare just for dachshunds. Your pup gets the whole place, our full attention, and first dibs on every lap.</p>
+      <h1 id="headline"><span>One dog</span> <span>at a time<span class="sr">.</span><svg class="stop" viewBox="0 0 34 34" fill="none" stroke="#351e18" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#ffdc72" stroke-width="3.6"/><path d="M7 7q10 9 1 21M27 6q-10 9-1 21" stroke-width="2.4"/></svg></span></h1>
+      <p class="intro">In-home daycare just for dachshunds in Lake Claire, Atlanta. Your pup gets the whole place, our full attention, and first dibs on every lap.</p>
       <div class="actions">
-        <button class="pill primary" data-dialog="contact" aria-haspopup="dialog">Check availability <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-        <a class="text-link price-link" href="#pricing">
-          <strong>$30 for 8 hours <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></strong>
-          <small>+$5 per extra hour</small>
-        </a>
+        <button class="button" data-dialog="contact" aria-haspopup="dialog">Check availability</button>
+        <a href="#pricing">$30 for 8 hours</a>
       </div>
     </div>
-    <figure class="album" aria-label="Daycare photo album">
-      <div class="photos">
-        <img src="walk.webp" alt="Tracy out in the sunshine with a dapple dachshund in a denim harness" width="1440" height="1080" fetchpriority="high" data-caption="On sniff patrol">
-        <img src="lap.webp" alt="Alex relaxing outside with a golden dachshund on his chest" width="1176" height="1008" loading="lazy" data-caption="On lap duty" hidden>
-        <img class="portrait" src="portrait.webp" alt="A golden long-haired dachshund with one very attentive ear" width="1008" height="1344" loading="lazy" data-caption="Was that a snack?" hidden>
-        <img class="pool" src="hero.jpg" alt="A little dachshund standing on a blue pool float held by hand" width="1000" height="1333" loading="lazy" data-caption="Pool supervisor" hidden>
-        <img class="porch" src="porch.webp" alt="A dapple dachshund sitting tall in Tracy’s lap on the porch" width="1008" height="1344" loading="lazy" data-caption="Porch patrol" hidden>
-        <img class="couch" src="approach.jpg" alt="A chocolate dachshund curled up beside Tracy on the couch" width="1200" height="900" loading="lazy" data-caption="Nap time" hidden>
-      </div>
-      <figcaption>
-        <span class="caption"><span id="caption" aria-live="polite" aria-atomic="true">On sniff patrol</span><svg class="icon heart" viewBox="0 0 28 26" aria-hidden="true"><path d="M14 23C11 17 1 10 3 5 5 0 12 4 14 10 18-1 27 0 25 8 24 13 18 18 14 23Z"/></svg></span>
-        <span class="album-controls">
-          <button class="round" aria-label="Previous photo" data-step="-1"><svg class="icon prev" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <button class="round" aria-label="Next photo" data-step="1"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
-        </span>
-      </figcaption>
-    </figure>
+    <img src="walk.webp" alt="Tracy out in the sunshine with a dapple dachshund in a denim harness" width="1440" height="1080" fetchpriority="high">
   </section>
 
-  <section class="rates" id="pricing" aria-label="Daycare pricing">
+  <section class="wrap day" id="day" aria-labelledby="day-title">
+    <div class="day-intro">
+      <h2 id="day-title">Expect a lot of photos.</h2>
+      <p>We text them to you throughout the day. In between, there are private walks at your dog’s pace, playtime, and naps on their usual schedule.</p>
+    </div>
+    <div class="photos">
+      <figure class="wide" style="--w:1.15"><img src="lap.webp" alt="Alex relaxing outside with a golden dachshund on his chest" width="1176" height="1008" loading="lazy"><figcaption>On lap duty</figcaption></figure>
+      <figure style="--w:.75"><img src="portrait.webp" alt="A golden long-haired dachshund with one very attentive ear" width="1008" height="1344" loading="lazy"><figcaption>Was that a snack?</figcaption></figure>
+      <figure style="--w:.75"><img src="hero.jpg" alt="A little dachshund standing on a blue pool float held by hand" width="1000" height="1333" loading="lazy"><figcaption>Pool supervisor</figcaption></figure>
+    </div>
+    <div class="photos">
+      <figure class="wide" style="--w:1.333"><img src="approach.jpg" alt="A chocolate dachshund curled up beside Tracy on the couch" width="1200" height="900" loading="lazy"><figcaption>Nap time</figcaption></figure>
+      <figure style="--w:.75"><img src="porch.webp" alt="A dapple dachshund sitting tall in Tracy’s lap on the porch" width="1008" height="1344" loading="lazy"><figcaption>Porch patrol</figcaption></figure>
+      <p class="leaf" style="--w:.567">We never overlap bookings. If your dachshund wants ten minutes with one particular leaf, we’ve got time.</p>
+    </div>
+  </section>
+
+  <section class="rates" id="pricing" aria-labelledby="pricing-title">
     <div class="wrap">
-      <div class="rate-strip">
-        <svg class="runner" viewBox="0 0 478 106" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" aria-hidden="true">
-          <path d="M8 61h20M21 73h10M9 40h9" stroke-width="3"/>
+      <h2 id="pricing-title">The longer the day, the longer the dog.</h2>
+      <div class="close-band">
+      <svg class="runner" viewBox="0 0 478 106" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" aria-hidden="true">
+          <path d="M4 61h18M9 40h9" stroke-width="3"/>
           <path d="m78 68-17 23q-7 10 4 10l37-29" fill="#351e18"/>
           <g class="back">
             <rect x="109" y="34" width="22" height="35" stroke="none" fill="#b75c2c"/>
@@ -287,41 +220,24 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
             <path d="M445 72q18-3 12 24" stroke-width="2.8"/>
           </g>
         </svg>
-        <p class="rate"><strong>$30</strong> <span>for an<br> 8-hour day</span></p>
-        <span class="divider" aria-hidden="true"></span>
-        <p class="rate"><strong>+$5</strong> <span>per extra<br> hour</span></p>
-      </div>
-      <div id="estimate">
-        <h3>Try 8–12 hours</h3>
-        <div class="estimate-row">
-          <div class="stepper">
-            <button class="round" id="less" aria-label="Remove one hour" disabled>−</button>
-            <span id="hours">8 hours</span>
-            <button class="round" id="more" aria-label="Add one hour">+</button>
-          </div>
-          <output class="total" aria-label="Estimated total">$30</output>
+      <div class="quote">
+        <output class="total" aria-label="Estimated total">$30</output>
+        <div class="stepper">
+          <button class="round" id="less" aria-label="Remove one hour" disabled>−</button>
+          <span id="hours" aria-live="polite">8 hours</span>
+          <button class="round" id="more" aria-label="Add one hour">+</button>
         </div>
         <p id="breakdown">$30 covers an 8-hour day. Each extra hour is $5.</p>
-        <button class="text-link" data-dialog="contact" aria-haspopup="dialog">Ask about drop-off and pickup times <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="button" data-dialog="contact" aria-haspopup="dialog">Check availability</button>
+      </div>
       </div>
     </div>
   </section>
-
 </main>
 <footer>
-  <p class="wrap"><span>© <span id="year">2026</span> Wiener Wonderland LLC</span><span>Lake Claire, Atlanta</span><span>Hello from Tracy &amp; Alex</span></p>
+  <p class="wrap"><span>Hello from Tracy &amp; Alex</span><span>Lake Claire, Atlanta</span><span>© <span id="year">2026</span> Wiener Wonderland LLC</span></p>
 </footer>
 
-<dialog id="approach" aria-labelledby="approach-title">
-      <button class="close round" aria-label="Close">×</button>
-      <h2 id="approach-title">A day here</h2>
-      <p>We never overlap bookings. So if your dachshund wants to spend ten minutes sniffing one particular leaf, we’ve got time.</p>
-      <ul id="services">
-        <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span><strong>Private walks</strong> at your dog’s pace.</span></li>
-        <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span><strong>Playtime and naps</strong> on their usual schedule.</span></li>
-        <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span><strong>Photos and texts</strong> throughout the day.</span></li>
-      </ul>
-</dialog>
 <dialog id="faq" aria-labelledby="faq-title">
     <button class="close round" aria-label="Close">×</button>
     <h2 id="faq-title">FAQ</h2>
@@ -335,11 +251,11 @@ details p{padding:0 2rem 1.5rem 0;max-width:36em}
 </dialog>
 <dialog id="contact" aria-labelledby="contact-title">
         <button class="close round" aria-label="Close">×</button>
-        <h2 id="contact-title">Tell us about your <em>dachshund.</em></h2>
+        <h2 id="contact-title">Tell us about your dachshund.</h2>
         <p>What’s their name? When do you need us? Call or email with your date and preferred drop-off and pickup times. We’ll reply within 24 hours.</p>
         <div class="actions">
-          <a class="pill primary" href="tel:14046474904"><svg class="icon" aria-hidden="true"><use href="#call"/></svg>(404) 647-4904</a>
-          <a class="text-link" href="mailto:apavluck@gmail.com?subject=Dachshund%20daycare%20availability">apavluck@gmail.com <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button" href="tel:14046474904">(404) 647-4904</a>
+          <a href="mailto:apavluck@gmail.com?subject=Dachshund%20daycare%20availability">apavluck@gmail.com</a>
         </div>
 </dialog>
 <script>
@@ -367,20 +283,7 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const photos = document.querySelectorAll('.photos img');
-const caption = document.getElementById('caption');
-let current = 0;
-document.querySelectorAll('.album-controls button').forEach(button => {
-  button.addEventListener('click', () => {
-    photos[current].hidden = true;
-    current = (current + Number(button.dataset.step) + photos.length) % photos.length;
-    photos[current].hidden = false;
-    caption.textContent = photos[current].dataset.caption;
-  });
-});
-
 const runner = document.querySelector('.runner');
-const estimate = document.getElementById('estimate');
 const less = document.getElementById('less');
 const more = document.getElementById('more');
 let extra = 0;
@@ -391,7 +294,7 @@ function changeHours(delta) {
   runner.style.setProperty('--extra', extra);
   runner.classList.toggle('caught', more.disabled);
   document.getElementById('hours').textContent = `${8 + extra} hours`;
-  estimate.querySelector('output').value = `$${30 + 5 * extra}`;
+  document.querySelector('.total').value = `$${30 + 5 * extra}`;
   document.getElementById('breakdown').textContent = extra
     ? `$30 for 8 hours + ${extra} extra hour${extra === 1 ? '' : 's'} at $5 each.`
     : '$30 covers an 8-hour day. Each extra hour is $5.';
